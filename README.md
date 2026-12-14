@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This extension is no longer maintained by Grafana Labs.** You're welcome to fork it and continue its development under your own namespace.
+
 [![Go Reference](https://pkg.go.dev/badge/github.com/grafana/xk6-kubernetes.svg)](https://pkg.go.dev/github.com/grafana/xk6-kubernetes)
 [![Version Badge](https://img.shields.io/github/v/release/grafana/xk6-kubernetes?style=flat-square)](https://github.com/grafana/xk6-kubernetes/releases)
 ![Build Status](https://img.shields.io/github/actions/workflow/status/grafana/xk6-kubernetes/ci.yml?style=flat-square)
